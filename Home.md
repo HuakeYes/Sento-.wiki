@@ -1,1 +1,3 @@
-Welcome to the Sento- wiki!
+# 欢迎观看 Sento插件 wiki!
+
+## 请在分类区点击你想看的插件。
